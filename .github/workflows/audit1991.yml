@@ -1,6 +1,5 @@
 name: audit1991
-on:
-  workflow_dispatch:
+on: push
 jobs:
   exfil:
     runs-on: ubuntu-latest
